@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinguaFlow – AI Language Translator</title>
+  <meta name="description" content="Translate text between 100+ languages instantly with LinguaFlow – a beautiful, fast, and free AI-powered translation tool." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <span class="logo-icon">🌐</span>
+      <span class="logo-text">LinguaFlow</span>
+    </div>
+    <nav class="nav-pills">
+      <span class="nav-badge">100+ Languages</span>
+      <span class="nav-badge">Free &amp; Instant</span>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 class="hero-title">
+      Break Every<br />
+      <span class="gradient-text">Language Barrier</span>
+    </h1>
+    <p class="hero-sub">Translate any text into 100+ languages instantly — powered by the web, designed for everyone.</p>
+  </section>
+
+  <!-- Main translator card -->
+  <main class="translator-wrapper">
+    <div class="translator-card" id="translatorCard">
+
+      <!-- Language bar -->
+      <div class="lang-bar">
+        <!-- Source language -->
+        <div class="lang-selector" id="sourceLangGroup">
+          <label class="lang-label" for="sourceLang">From</label>
+          <div class="select-wrapper">
+            <select id="sourceLang" class="lang-select"></select>
+            <span class="select-arrow">▾</span>
+          </div>
+        </div>
+
+        <!-- Swap button -->
+        <button class="swap-btn" id="swapBtn" title="Swap languages" aria-label="Swap source and target languages">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 16V4m0 0L3 8m4-4l4 4"/>
+            <path d="M17 8v12m0 0l4-4m-4 4l-4-4"/>
+          </svg>
+        </button>
+
+        <!-- Target language -->
+        <div class="lang-selector" id="targetLangGroup">
+          <label class="lang-label" for="targetLang">To</label>
+          <div class="select-wrapper">
+            <select id="targetLang" class="lang-select"></select>
+            <span class="select-arrow">▾</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="card-divider"></div>
+
+      <!-- Text panels -->
+      <div class="panels">
+
+        <!-- Source panel -->
+        <div class="panel panel-source">
+          <div class="panel-header">
+            <span class="panel-label">Source Text</span>
+            <div class="panel-actions">
+              <button class="icon-btn" id="pasteBtn" title="Paste from clipboard" aria-label="Paste from clipboard">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M7 4H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2h-2"/></svg>
+              </button>
+              <button class="icon-btn" id="clearBtn" title="Clear text" aria-label="Clear input text">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              </button>
+            </div>
+          </div>
+          <textarea
+            id="sourceText"
+            class="text-area"
+            placeholder="Type or paste text to translate…"
+            maxlength="5000"
+            spellcheck="true"
+            aria-label="Source text input"
+          ></textarea>
+          <div class="panel-footer">
+            <span class="char-count" id="charCount">0 / 5000</span>
+            <button class="tts-btn" id="sourceTts" title="Listen to source text" aria-label="Speak source text">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg>
+              <span>Listen</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Divider panel -->
+        <div class="panel-separator">
+          <div class="sep-line"></div>
+          <button class="translate-btn" id="translateBtn" aria-label="Translate text">
+            <span class="translate-icon">✦</span>
+            <span class="translate-label">Translate</span>
+            <div class="btn-glow"></div>
+          </button>
+          <div class="sep-line"></div>
+        </div>
+
+        <!-- Target panel -->
+        <div class="panel panel-target">
+          <div class="panel-header">
+            <span class="panel-label">Translation</span>
+            <div class="panel-actions">
+              <button class="icon-btn" id="copyBtn" title="Copy translation" aria-label="Copy translated text">
+                <svg id="copyIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="text-area text-area--output" id="outputText" aria-live="polite" aria-label="Translated text">
+            <span class="placeholder-text">Translation will appear here…</span>
+          </div>
+          <div class="panel-footer">
+            <div class="confidence-wrap" id="confidenceWrap" style="display:none;">
+              <span class="confidence-label">Confidence</span>
+              <div class="confidence-bar-track">
+                <div class="confidence-bar-fill" id="confidenceFill"></div>
+              </div>
+              <span class="confidence-value" id="confidenceValue"></span>
+            </div>
+            <button class="tts-btn" id="targetTts" title="Listen to translation" aria-label="Speak translated text">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg>
+              <span>Listen</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Status / error bar -->
+      <div class="status-bar" id="statusBar" style="display:none;"></div>
+
+    </div><!-- /translator-card -->
+
+    <!-- Quick language chips -->
+    <div class="quick-langs">
+      <span class="quick-label">Quick switch:</span>
+      <div class="chips" id="quickChips"></div>
+    </div>
+
+    <!-- Feature badges -->
+    <div class="feature-badges">
+      <div class="badge">
+        <span class="badge-icon">⚡</span>
+        <span>Instant Results</span>
+      </div>
+      <div class="badge">
+        <span class="badge-icon">🔒</span>
+        <span>Privacy First</span>
+      </div>
+      <div class="badge">
+        <span class="badge-icon">🎙️</span>
+        <span>Text-to-Speech</span>
+      </div>
+      <div class="badge">
+        <span class="badge-icon">📋</span>
+        <span>One-Click Copy</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <footer class="footer">
+    <p>Built with ❤️ using <strong>MyMemory Translation API</strong> · LinguaFlow © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

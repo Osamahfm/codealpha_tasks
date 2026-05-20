@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": "C:\\Python313\\python.exe",
+
+  "python.analysis.extraPaths": [
+    "C:\\Python313\\Lib\\site-packages",
+    "C:\\Users\\osama\\AppData\\Roaming\\Python\\Python313\\site-packages"
+  ],
+
+  "python.analysis.typeCheckingMode": "off",
+
+  "pyrefly.enable": false,
+  "pyrefly.enabled": false,
+
+  "python.languageServer": "Pylance",
+
+  "extensions.unwantedRecommendations": ["pyrefly.pyrefly"]
+}

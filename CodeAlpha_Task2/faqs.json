@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is a leading technology platform that provides innovative software solutions, internship programs, and developer tools to help individuals and organizations grow in the tech industry."
+  },
+  {
+    "id": 2,
+    "question": "How do I create an account?",
+    "answer": "To create an account, click the 'Sign Up' button on our homepage, fill in your name, email address, and a strong password, then verify your email to get started."
+  },
+  {
+    "id": 3,
+    "question": "How can I reset my password?",
+    "answer": "To reset your password, click 'Forgot Password' on the login page, enter your registered email address, and follow the instructions sent to your inbox."
+  },
+  {
+    "id": 4,
+    "question": "Is CodeAlpha free to use?",
+    "answer": "CodeAlpha offers a free tier with core features. Premium plans with advanced tools and analytics are available at competitive prices. Visit our pricing page for full details."
+  },
+  {
+    "id": 5,
+    "question": "What programming languages are supported?",
+    "answer": "We support a wide range of programming languages including Python, JavaScript, Java, C++, C#, Ruby, Go, Swift, Kotlin, and many more through our integrated development environment."
+  },
+  {
+    "id": 6,
+    "question": "How do I contact customer support?",
+    "answer": "You can reach our support team 24/7 via live chat on our website, by emailing support@codealpha.tech, or by calling our toll-free number 1-800-CODE-ALPHA."
+  },
+  {
+    "id": 7,
+    "question": "Can I cancel my subscription anytime?",
+    "answer": "Yes, you can cancel your subscription at any time from your account settings. Your access will continue until the end of the current billing cycle with no additional charges."
+  },
+  {
+    "id": 8,
+    "question": "How do I upgrade my plan?",
+    "answer": "To upgrade your plan, go to Account Settings → Subscription → Upgrade Plan. Choose your desired plan and complete the payment process. The upgrade takes effect immediately."
+  },
+  {
+    "id": 9,
+    "question": "Is my data secure?",
+    "answer": "Absolutely. We use industry-standard AES-256 encryption for data at rest and TLS 1.3 for data in transit. We are SOC 2 Type II certified and fully GDPR compliant."
+  },
+  {
+    "id": 10,
+    "question": "How do I download my data?",
+    "answer": "You can export all your data by going to Account Settings → Privacy → Download My Data. A secure download link will be emailed to you within 24 hours."
+  },
+  {
+    "id": 11,
+    "question": "Does CodeAlpha have a mobile app?",
+    "answer": "Yes! The CodeAlpha mobile app is available for both iOS and Android. Download it from the App Store or Google Play Store to code on the go."
+  },
+  {
+    "id": 12,
+    "question": "How do I join the internship program?",
+    "answer": "To apply for our internship program, visit the Careers section on our website, select 'Internships', and submit your resume along with a brief cover letter. Applications are reviewed on a rolling basis."
+  },
+  {
+    "id": 13,
+    "question": "What are the system requirements?",
+    "answer": "CodeAlpha runs on any modern browser (Chrome, Firefox, Safari, Edge). For the desktop app, you need Windows 10+, macOS 10.15+, or Ubuntu 18.04+ with at least 4GB RAM and 2GB disk space."
+  },
+  {
+    "id": 14,
+    "question": "How do I collaborate with team members?",
+    "answer": "Use our built-in collaboration tools: invite team members via email, use real-time co-editing, leave comments on code, and manage permissions through the Team Dashboard."
+  },
+  {
+    "id": 15,
+    "question": "What payment methods are accepted?",
+    "answer": "We accept all major credit and debit cards (Visa, Mastercard, AMEX), PayPal, Apple Pay, Google Pay, and bank transfers for enterprise plans."
+  },
+  {
+    "id": 16,
+    "question": "How do I integrate with GitHub?",
+    "answer": "Go to Settings → Integrations → GitHub, click 'Connect', and authorize CodeAlpha to access your repositories. You can then import, push, and sync projects directly."
+  },
+  {
+    "id": 17,
+    "question": "Can I use CodeAlpha offline?",
+    "answer": "Our desktop app supports limited offline functionality. You can write and edit code offline, and changes sync automatically when you reconnect to the internet."
+  },
+  {
+    "id": 18,
+    "question": "How do I delete my account?",
+    "answer": "To permanently delete your account, go to Account Settings → Privacy → Delete Account. Note this action is irreversible and all your data will be removed within 30 days."
+  },
+  {
+    "id": 19,
+    "question": "What is the refund policy?",
+    "answer": "We offer a 30-day money-back guarantee for all paid plans. If you're not satisfied, contact support within 30 days of purchase for a full refund, no questions asked."
+  },
+  {
+    "id": 20,
+    "question": "How do I report a bug?",
+    "answer": "To report a bug, click the 'Help' icon in the app and select 'Report an Issue', or email bugs@codealpha.tech with a description, screenshots, and steps to reproduce the issue."
+  },
+  {
+    "id": 21,
+    "question": "Does CodeAlpha support API access?",
+    "answer": "Yes, we provide a comprehensive REST API and GraphQL API. API documentation is available at docs.codealpha.tech. API keys can be generated from your developer settings."
+  },
+  {
+    "id": 22,
+    "question": "How many projects can I create?",
+    "answer": "Free users can create up to 5 projects. Pro users get unlimited projects. Enterprise plans include custom quotas tailored to your organization's needs."
+  },
+  {
+    "id": 23,
+    "question": "Is there a student discount?",
+    "answer": "Yes! Students with a valid .edu email address receive a 50% discount on all paid plans. Verify your student status in Account Settings → Student Verification."
+  },
+  {
+    "id": 24,
+    "question": "How do I change my email address?",
+    "answer": "To update your email, go to Account Settings → Profile → Email Address. Enter your new email and confirm the change via a verification link sent to both addresses."
+  },
+  {
+    "id": 25,
+    "question": "What is two-factor authentication?",
+    "answer": "Two-factor authentication (2FA) adds an extra layer of security by requiring a one-time code from your phone in addition to your password. Enable it in Security Settings."
+  },
+  {
+    "id": 26,
+    "question": "How do I enable dark mode?",
+    "answer": "Toggle dark mode by clicking your profile avatar → Appearance → Theme, and selecting 'Dark'. It also auto-adjusts based on your system preferences if 'System Default' is selected."
+  },
+  {
+    "id": 27,
+    "question": "Can I share my projects publicly?",
+    "answer": "Yes! You can make any project public by going to Project Settings → Visibility → Public. Public projects can be viewed and forked by other CodeAlpha users."
+  },
+  {
+    "id": 28,
+    "question": "How do I run my code?",
+    "answer": "Click the green 'Run' button in the editor toolbar, or press Ctrl+Enter (Cmd+Enter on Mac). Output appears in the integrated terminal panel below the editor."
+  },
+  {
+    "id": 29,
+    "question": "What is the storage limit?",
+    "answer": "Free accounts include 1GB of storage. Pro accounts get 50GB, and Enterprise accounts get unlimited storage with custom backup policies."
+  },
+  {
+    "id": 30,
+    "question": "How do I get a certificate?",
+    "answer": "Upon completing any CodeAlpha course or internship, you automatically receive a verifiable digital certificate. Download it from your Profile → Achievements → Certificates."
+  }
+]
